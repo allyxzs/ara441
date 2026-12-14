@@ -1,0 +1,17 @@
+{
+  "name": "ara441-teia",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Grafo local de imports/chamadas entre módulos em TypeScript: ciclos, acoplamento, módulos centrais, órfãos e profundidade, sem enviar código a serviço nenhum.",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "serve": "node src/main.ts serve",
+    "grafico": "node src/main.ts grafico",
+    "test": "node --test tests/*.test.ts"
+  },
+  "license": "MIT"
+}
