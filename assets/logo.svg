@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280" role="img" aria-label="Logotipo do ARA 441 Teia: teia de aranha num canto escuro com gotas de orvalho e a aranha pendurada">
+  <rect width="280" height="280" rx="18" fill="#171210"/>
+  <line x1="0" y1="70" x2="280" y2="70" stroke="#241c16" stroke-width="3"/>
+  <line x1="0" y1="140" x2="280" y2="140" stroke="#241c16" stroke-width="3"/>
+  <line x1="0" y1="210" x2="280" y2="210" stroke="#241c16" stroke-width="3"/>
+  <line x1="90" y1="0" x2="90" y2="70" stroke="#241c16" stroke-width="3"/>
+  <line x1="200" y1="70" x2="200" y2="140" stroke="#241c16" stroke-width="3"/>
+  <line x1="70" y1="140" x2="70" y2="210" stroke="#241c16" stroke-width="3"/>
+  <line x1="190" y1="210" x2="190" y2="280" stroke="#241c16" stroke-width="3"/>
+  <!-- fios radiais a partir do canto superior esquerdo -->
+  <g stroke="#8a7a63" stroke-width="1.6" opacity="0.85">
+    <line x1="18" y1="14" x2="262" y2="30"/>
+    <line x1="18" y1="14" x2="248" y2="118"/>
+    <line x1="18" y1="14" x2="198" y2="196"/>
+    <line x1="18" y1="14" x2="122" y2="244"/>
+    <line x1="18" y1="14" x2="34" y2="262"/>
+  </g>
+  <!-- fios concêntricos com barriga -->
+  <g fill="none" stroke="#b9a888" stroke-width="1.6" opacity="0.9">
+    <path d="M 92 20 Q 96 44 88 62 Q 66 84 44 92 Q 26 76 24 88"/>
+    <path d="M 166 24 Q 158 66 140 104 Q 104 140 72 162 Q 44 128 30 170"/>
+    <path d="M 238 28 Q 220 92 188 158 Q 138 210 96 232 Q 58 182 36 244"/>
+  </g>
+  <!-- fio do ciclo, âmbar -->
+  <line x1="140" y1="104" x2="188" y2="158" stroke="#e0a458" stroke-width="3" stroke-dasharray="6 4"/>
+  <!-- gotas de orvalho -->
+  <g>
+    <circle cx="88" cy="62" r="10" fill="#cfe3e0" fill-opacity="0.3" stroke="#cfe3e0" stroke-width="2"/>
+    <circle cx="85" cy="58" r="2.4" fill="#f4efe2"/>
+    <circle cx="140" cy="104" r="13" fill="#e0a458" fill-opacity="0.3" stroke="#e0a458" stroke-width="2"/>
+    <circle cx="135" cy="99" r="3" fill="#f4efe2"/>
+    <circle cx="188" cy="158" r="11" fill="#e0a458" fill-opacity="0.3" stroke="#e0a458" stroke-width="2"/>
+    <circle cx="184" cy="153" r="2.6" fill="#f4efe2"/>
+    <circle cx="72" cy="162" r="9" fill="#cfe3e0" fill-opacity="0.3" stroke="#cfe3e0" stroke-width="2"/>
+    <circle cx="69" cy="158" r="2.2" fill="#f4efe2"/>
+    <circle cx="96" cy="232" r="8" fill="#cfe3e0" fill-opacity="0.3" stroke="#cfe3e0" stroke-width="2"/>
+    <circle cx="93" cy="228" r="2" fill="#f4efe2"/>
+  </g>
+  <!-- aranha pendurada -->
+  <g stroke="#8a7a63" stroke-linecap="round">
+    <line x1="228" y1="0" x2="228" y2="52" stroke-width="1.2" opacity="0.7"/>
+    <g fill="none" stroke-width="2.6">
+      <path d="M 228 66 L 210 52 L 196 60"/>
+      <path d="M 228 66 L 207 62 L 192 72"/>
+      <path d="M 228 66 L 209 74 L 196 88"/>
+      <path d="M 228 66 L 214 80 L 205 96"/>
+      <path d="M 228 66 L 247 51 L 262 59"/>
+      <path d="M 228 66 L 250 61 L 265 71"/>
+      <path d="M 228 66 L 248 74 L 261 87"/>
+      <path d="M 228 66 L 242 80 L 252 95"/>
+    </g>
+    <ellipse cx="228" cy="78" rx="11" ry="14" fill="#241b14" stroke-width="1.8"/>
+    <path d="M 221 74 Q 228 80 235 74" fill="none" stroke="#c98a3d" stroke-width="2"/>
+    <circle cx="228" cy="59" r="7.5" fill="#2e2118" stroke-width="1.8"/>
+  </g>
+  <circle cx="225.5" cy="57" r="1.7" fill="#e8dcc4"/>
+  <circle cx="230.5" cy="57" r="1.7" fill="#e8dcc4"/>
+  <text x="140" y="272" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" letter-spacing="3" fill="#e8dcc4">441</text>
+</svg>
